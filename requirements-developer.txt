@@ -1,0 +1,4 @@
+burnysc2==7.3.0
+pys2clientprotocol==1.0.2
+aiohttp==3.14.5
+portpicker==1.6.0

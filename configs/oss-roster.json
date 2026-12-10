@@ -1,0 +1,150 @@
+[
+  {
+    "id": "12poolbot",
+    "label": "12PoolBot",
+    "race": "Zerg",
+    "source": "aiarena",
+    "page": "https://aiarena.net/bots/357/",
+    "botZipUpdated": "2026-08-07T16:13:16.180672+00:00",
+    "archive": "12PoolBot.zip",
+    "sha256": "ee12baab2087683bc4e18a5529c97e578f2b474532f58ef4a225a312f5c26002",
+    "author": "Phantom",
+    "license": "не указана; публичная загрузка AI Arena",
+    "include": ["bot", "ares", "sc2", "sc2_helper", "map_analyzer", "cython_extensions", "leitwerk", "config.yml", "zerg_builds.yml"],
+    "entry": {"module": "bot", "class": "TwelvePoolBot", "working_assets": ["config.yml", "zerg_builds.yml"]}
+  },
+  {
+    "id": "tartarus",
+    "label": "Tartarus",
+    "race": "Zerg",
+    "source": "aiarena",
+    "page": "https://aiarena.net/bots/742/",
+    "botZipUpdated": "2026-08-14T08:40:22.269047+00:00",
+    "archive": "Tartarus.zip",
+    "sha256": "30c61fc5d56591184ce945807d21d95f918ccdfc2531f286d94970af8c11ceac",
+    "author": "Martincho506",
+    "license": "не указана; публичная загрузка AI Arena",
+    "include": ["bot", "ares-sc2/LICENSE", "ares-sc2/src/ares", "ares-sc2/sc2_helper", "sc2", "map_analyzer", "cython_extensions", "config.yml", "protoss_builds.yml"],
+    "entry": {"module": "bot.main", "class": "Tartarus", "vendor_paths": ["ares-sc2/src", "ares-sc2"], "working_assets": ["config.yml", "protoss_builds.yml"]}
+  },
+  {
+    "id": "what",
+    "label": "what",
+    "race": "Zerg",
+    "source": "aiarena",
+    "page": "https://aiarena.net/bots/997/",
+    "repository": "https://github.com/raspersc2/what",
+    "botZipUpdated": "2026-04-16T20:17:13.538693+00:00",
+    "archive": "what.zip",
+    "archive_url": "https://aiarena.net/bots/997/bot_zip",
+    "sha256": "a3e4dcf68c6f07e8c21802c1120b8ca6b9700f7cc1a44afec7f53c1a97990cad",
+    "author": "rasper",
+    "license": "MIT in linked source repository; public bot ZIP carries dependency MIT license only",
+    "license_file": "ares-sc2/LICENSE",
+    "include": [
+      "bot",
+      "ares-sc2/LICENSE",
+      "ares-sc2/src/ares",
+      "ares-sc2/sc2_helper",
+      "sc2",
+      "map_analyzer",
+      "cython_extensions",
+      "config.yml",
+      "zerg_builds.yml"
+    ],
+    "entry": {
+      "module": "bot.main",
+      "class": "MyBot",
+      "vendor_paths": [
+        "ares-sc2/src",
+        "ares-sc2"
+      ],
+      "working_assets": [
+        "config.yml",
+        "zerg_builds.yml"
+      ]
+    }
+  },
+  {
+    "id": "burny-proxy-rax",
+    "label": "ProxyRaxBot",
+    "race": "Terran",
+    "repository": "https://github.com/BurnySc2/python-sc2",
+    "commit": "e9dc167af2806339068aa808eecb694c74a3ed24",
+    "archive": "https://codeload.github.com/BurnySc2/python-sc2/zip/e9dc167af2806339068aa808eecb694c74a3ed24",
+    "cache_file": "python-sc2-examples-pinned.zip",
+    "sha256": "2244021748fac3f443ba0878e80ed3adefb628bb544bba82cb62e8ec0e88650f",
+    "author": "BurnySc2 / python-sc2 contributors",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "include": [
+      "LICENSE",
+      "examples/terran/proxy_rax.py"
+    ],
+    "entry": {
+      "import_root": "examples/terran",
+      "module": "proxy_rax",
+      "class": "ProxyRaxBot"
+    }
+  },
+  {
+    "id": "roachrush",
+    "label": "RoachRush",
+    "race": "Zerg",
+    "repository": "https://github.com/tweakimp/RoachRush",
+    "commit": "b217f1f1bd7f30fe3d36f5138bf4a89f54be7ca5",
+    "archive": "https://codeload.github.com/tweakimp/RoachRush/zip/b217f1f1bd7f30fe3d36f5138bf4a89f54be7ca5",
+    "cache_file": "tweakimp-RoachRush.zip",
+    "sha256": "d8e35cd8b5ff57daadad14efc044ba32271f8e4e45454dd27cce35bca8ab8866",
+    "author": "tweakimp",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "include": [
+      "LICENSE",
+      "Main.py"
+    ],
+    "entry": {
+      "module": "Main",
+      "class": "RoachRush",
+      "compat": true
+    }
+  },
+  {
+    "id": "really",
+    "label": "really",
+    "race": "Protoss",
+    "source": "aiarena",
+    "page": "https://aiarena.net/bots/934/",
+    "repository": "https://github.com/raspersc2/really",
+    "botZipUpdated": "2026-04-16T20:16:38.173628+00:00",
+    "archive": "really.zip",
+    "archive_url": "https://aiarena.net/bots/934/bot_zip",
+    "sha256": "be511e9e7d7da727e2cf09b78f04f1bacfa6b854b11b6b1e113ddc781b652ae3",
+    "author": "rasper",
+    "license": "MIT in linked source repository; public bot ZIP carries dependency MIT license only",
+    "license_file": "ares-sc2/LICENSE",
+    "include": [
+      "bot",
+      "ares-sc2/LICENSE",
+      "ares-sc2/src/ares",
+      "ares-sc2/sc2_helper",
+      "sc2",
+      "map_analyzer",
+      "cython_extensions",
+      "config.yml",
+      "protoss_builds.yml"
+    ],
+    "entry": {
+      "module": "bot.main",
+      "class": "MyBot",
+      "vendor_paths": [
+        "ares-sc2/src",
+        "ares-sc2"
+      ],
+      "working_assets": [
+        "config.yml",
+        "protoss_builds.yml"
+      ]
+    }
+  }
+]

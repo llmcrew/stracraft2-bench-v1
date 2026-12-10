@@ -1,0 +1,12 @@
+{
+  "client": {"file_version": "5.0.17.98745", "base_build": 98745, "game_version": "5.0.17.98745", "data_version": "7360F2797C4A59583C27507DFCCC48C6", "data_build": 98745},
+  "python": "3.12.10",
+  "burnysc2": "7.3.0",
+  "pys2clientprotocol": "1.0.2",
+  "omp": "19.1.1",
+  "model": {"selector": "openai-codex/gpt-6.2-sol", "effort": "high", "contextWindow": 922000, "maxTokens": 128000},
+  "worker_image": "python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db",
+  "docker_engine": "29.9.2",
+  "ffmpeg": "9.0.1",
+  "map_lock": "configs/developer-scenario.json"
+}

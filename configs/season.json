@@ -1,0 +1,58 @@
+{
+  "schema_version": "season_config.v1",
+  "id": "commander-season-v1",
+  "scenario": {
+    "base": "configs/developer-scenario.json",
+    "seed": 1729,
+    "step_loops": 8,
+    "max_game_loop": 40320,
+    "match_timeout_seconds": 1200,
+    "decision_interval_loops": 336,
+    "decision_deadline_seconds": 120.0
+  },
+  "participant": {
+    "model_env": "SC2_MODEL",
+    "api_base_env": "SC2_API_BASE",
+    "api_key_env": "SC2_API_KEY",
+    "revision_env": "SC2_MODEL_REVISION",
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "reasoning_effort": "low"
+  },
+  "blizzard": {
+    "races": [
+      "Terran",
+      "Zerg",
+      "Protoss"
+    ],
+    "difficulties": [
+      "VeryEasy",
+      "Easy",
+      "Medium",
+      "MediumHard",
+      "Hard",
+      "Harder",
+      "VeryHard"
+    ],
+    "ai_build": "RandomBuild"
+  },
+  "checkpoints": {
+    "required_lineage": "own_commander_weights",
+    "config_path": "configs/season-checkpoints.local.json",
+    "config_env": "SC2_SEASON_CHECKPOINTS_CONFIG",
+    "slots": [
+      {
+        "id": "checkpoint-commander-v1",
+        "label": "Commander Weights v1 (Historical)"
+      },
+      {
+        "id": "checkpoint-commander-v2",
+        "label": "Commander Weights v2 (Historical)"
+      }
+    ]
+  },
+  "human": {
+    "id": "human-local",
+    "label": "Human (Local)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "belshir-panel-v2",
+  "protocol_version": 2,
+  "declared_at_utc": "2026-11-24T19:00:00Z",
+  "race": "Terran vs Terran",
+  "map": "maps/BelShirVestigeLE.SC2Map",
+  "map_source": "https://raw.githubusercontent.com/Blizzard/s2client-api/614acc00abb5355e4c94a1b0279b46e9d845b7ce/maps/Ladder/%282%29Bel%27ShirVestigeLE%20%28Void%29.SC2Map",
+  "map_sha256": "9cb078a287c76c0b55e3bc137b0e4590415231367d7c5724ab1bfd24a06a1d1e",
+  "starts": [[114.5, 25.5], [29.5, 134.5]],
+  "seeds": [1741, 1747],
+  "opponents": [
+    {
+      "id": "raider_pressure",
+      "style": "early_barracks_marine_pressure",
+      "path": "tracks/developer/opponents/raider_pressure.py",
+      "sha256": "4bf0b18543deb8104e0bc02f91045903a6265fb51c27474551cee83939f3b978"
+    },
+    {
+      "id": "macro_defense",
+      "style": "economic_orbital_macro_timing",
+      "path": "tracks/developer/opponents/macro_defense.py",
+      "sha256": "48e6c47da0c485194e36a7213286ac8963e42feccdabd8bb172731e1e524757b"
+    }
+  ],
+  "nomination": "all_admitted",
+  "step_loops": 16,
+  "max_game_loop": 40320,
+  "setup_timeout_seconds": 90,
+  "match_timeout_seconds": 480,
+  "worker_reply_seconds": 2
+}

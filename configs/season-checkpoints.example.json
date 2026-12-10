@@ -1,0 +1,22 @@
+{
+  "schema_version": "season_checkpoints.v1",
+  "description": "Copy to configs/season-checkpoints.local.json or set SC2_SEASON_CHECKPOINTS_CONFIG. Fill in actual immutable revisions, pinned model IDs and distinct API bases for our own historical Commander weights. Keep API keys in env only.",
+  "checkpoints": [
+    {
+      "id": "checkpoint-commander-v1",
+      "lineage": "own_commander_weights",
+      "weights_revision": null,
+      "model": null,
+      "api_base": null,
+      "api_key_env": "SC2_CHECKPOINT_V1_API_KEY"
+    },
+    {
+      "id": "checkpoint-commander-v2",
+      "lineage": "own_commander_weights",
+      "weights_revision": null,
+      "model": null,
+      "api_base": null,
+      "api_key_env": "SC2_CHECKPOINT_V2_API_KEY"
+    }
+  ]
+}

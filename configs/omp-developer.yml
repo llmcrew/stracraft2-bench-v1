@@ -1,0 +1,17 @@
+retry:
+  enabled: false
+  maxRetries: 0
+  modelFallback: false
+contextPromotion:
+  enabled: false
+advisor:
+  enabled: false
+memories:
+  enabled: false
+browser:
+  enabled: false
+computer:
+  enabled: false
+mcp:
+  enableProjectConfig: false
+  shared: false

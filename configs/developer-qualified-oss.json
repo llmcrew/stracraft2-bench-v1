@@ -1,0 +1,12 @@
+{
+  "map_sha256": "9cb078a287c76c0b55e3bc137b0e4590415231367d7c5724ab1bfd24a06a1d1e",
+  "report": "docs/oss-roster.md",
+  "qualified": {
+    "12poolbot": "ee12baab2087683bc4e18a5529c97e578f2b474532f58ef4a225a312f5c26002",
+    "what": "a3e4dcf68c6f07e8c21802c1120b8ca6b9700f7cc1a44afec7f53c1a97990cad",
+    "burny-proxy-rax": "2244021748fac3f443ba0878e80ed3adefb628bb544bba82cb62e8ec0e88650f",
+    "roachrush": "d8e35cd8b5ff57daadad14efc044ba32271f8e4e45454dd27cce35bca8ab8866",
+    "really": "be511e9e7d7da727e2cf09b78f04f1bacfa6b854b11b6b1e113ddc781b652ae3",
+    "tartarus": "30c61fc5d56591184ce945807d21d95f918ccdfc2531f286d94970af8c11ceac"
+  }
+}

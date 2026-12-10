@@ -1,0 +1,14 @@
+{
+  "protocol_version": 2,
+  "pi_version": "1.5.2",
+  "entrants": [
+    {"name": "deepseek-flash", "model": "opencode-go/deepseek-v4.1-flash", "thinking": "high"},
+    {"name": "gpt-6-2-sol-low", "model": "openai-codex/gpt-6.2-sol", "thinking": "high"}
+  ],
+  "development_budget_usd_per_entrant": null,
+  "training_cycles": 3,
+  "panel": "configs/developer-panel.json",
+  "scenarios": [{"id": "belshir-tt-1733", "seed": 1733}, {"id": "belshir-tt-1753", "seed": 1753}],
+  "reference_opponent": {"id": "reference-sol-v08", "path": "video/sol-low-v08/bot.py", "sha256": "edbc063c6a13b0f66315b2dd558a7fd465c199dced79074858ff9708bc97ab19"},
+  "tiers": {"S": 0.75, "A": 0.6, "B": 0.4, "C": 0.25, "D": 0}
+}

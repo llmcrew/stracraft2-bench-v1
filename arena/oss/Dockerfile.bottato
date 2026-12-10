@@ -1,0 +1,23 @@
+FROM --platform=linux/amd64 python@sha256:8191c572cf979a5dbc7345474ed93d96c56a6ac95c1dae2451132fe1ba633ae3 AS packages
+COPY dependencies.txt /dependencies.txt
+COPY wheelhouse/ /wheelhouse/
+RUN python -m venv /venv \
+    && grep -E '^(setuptools|wheel)==' /dependencies.txt > /build.txt \
+    && /venv/bin/pip install --no-index --find-links=/wheelhouse --require-hashes -r /build.txt \
+    && /venv/bin/pip install --no-index --find-links=/wheelhouse --require-hashes --no-build-isolation -r /dependencies.txt \
+    && /venv/bin/pip check
+COPY bot/ /bot/
+WORKDIR /bot
+RUN /venv/bin/python cython_extensions/setup.py build_ext --inplace \
+    && gcc -O2 -shared -fPIC -o /bot/analysis/MapAnalyzer/cext/mapanalyzerext.so \
+       -I$(/venv/bin/python -c 'import numpy; print(numpy.get_include())') \
+       -I$(/venv/bin/python -c 'import sysconfig; print(sysconfig.get_path("include"))') \
+       /bot/analysis/MapAnalyzer/cext/src/ma_ext.c \
+    && rm -rf /bot/build
+
+FROM --platform=linux/amd64 python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db
+COPY --from=packages /venv /venv
+COPY --from=packages /bot /bot
+COPY player.py compat.py wire.py entry.json /opt/arena/
+WORKDIR /tmp
+USER 65534:65534

@@ -1,0 +1,24 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & local configs
+.env
+configs/season-checkpoints.local.json
+
+# Local experiment runs, logs, sessions, replays & media
+runs/
+video/
+habr/
+*.SC2Replay
+*.log
+*.mp4
+
+# Rust build output
+operator-ui/target/
+
+# OS metadata
+.DS_Store
+Thumbs.db

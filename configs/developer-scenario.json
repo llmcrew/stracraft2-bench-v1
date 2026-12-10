@@ -1,0 +1,18 @@
+{
+  "declared_at_utc": "2026-11-23T20:56:07Z",
+  "id": "belshir-tt-1729",
+  "race": "Terran vs Terran",
+  "map": "maps/BelShirVestigeLE.SC2Map",
+  "map_source": "https://raw.githubusercontent.com/Blizzard/s2client-api/614acc00abb5355e4c94a1b0279b46e9d845b7ce/maps/Ladder/%282%29Bel%27ShirVestigeLE%20%28Void%29.SC2Map",
+  "map_sha256": "9cb078a287c76c0b55e3bc137b0e4590415231367d7c5724ab1bfd24a06a1d1e",
+  "seed": 1729,
+  "starts": [[114.5, 25.5], [29.5, 134.5]],
+  "participant_start": 0,
+  "opponent": "trusted_pressure",
+  "step_loops": 16,
+  "max_game_loop": 40320,
+  "setup_timeout_seconds": 90,
+  "match_timeout_seconds": 480,
+  "worker_reply_seconds": 2,
+  "rule": "Первый завершивший тренировочный матч без ошибки участника — неизменяемый v0. working_candidate продвигается на каждый следующий снимок участника (включая поражения и исправляемые ошибки кода), позволяя достраивать многошаговый план или делать полный rewrite; по явному выбору автора допустима опора на любой прежний свой снимок. champion определяется только судьёй по полной равной восьмиматчевой панели (2 соперника × 2 seed × 2 старта): строго больше очков повышает претендента, равенство и незавершённая серия сохраняют действующего, сбой арены не является спортивным результатом."
+}
